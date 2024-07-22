@@ -1,4 +1,3 @@
-Welcome to the my-app wiki!
 使用 Create React App (CRA) 和 Electron 构建一个桌面应用是一种流行的方式，既能享受到 React 的开发体验，又能利用 Electron 实现跨平台的桌面应用。
 
 以下是一个简要指南，展示如何使用 Create React App 配合 Electron 创建一个简单的桌面应用。
